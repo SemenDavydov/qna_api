@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.env
+*.sqlite3
+
+# Virtualenv
+.venv/
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Docker
+*.log
+*.pid
+*.sock
+*.seed
+*.pid.lock
+db_data/
+pg_data/
